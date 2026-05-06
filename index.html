@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Collar Dracónico</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="font-family: Arial; text-align:center; padding:20px;">
+
+  <h1>Collar Garra Dracónica</h1>
+
+  <img src="https://via.placeholder.com/300" width="80%">
+
+  <p><s>S/159</s> <strong style="color:red;">S/99</strong></p>
+
+  <p>Acero inoxidable. Diseño único de dragón.</p>
+
+  <p><strong>Envíos:</strong><br>
+  Lima: Delivery S/10<br>
+  Provincia: Adelanto S/20 (Shalom / Olva)</p>
+
+  <button onclick="confirmar()" style="padding:15px; font-size:16px;">
+    Pedir por WhatsApp
+  </button>
+
+<script>
+function confirmar() {
+  let respuesta = confirm("¿Leíste todos los detalles?");
+  if (respuesta) {
+    window.location.href = "https://wa.me/51999999999?text=Hola,%20quiero%20el%20collar%20en%20oferta";
+  } else {
+    window.scrollTo(0,0);
+  }
+}
+</script>
+
+</body>
+</html>
